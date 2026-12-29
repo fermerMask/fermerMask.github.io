@@ -1,189 +1,108 @@
 <!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Satoshi Portfolio</title>
-        <link rel="stylesheet" href="./style.css" />
-    </head>
-    <body>
-        <main class="page">
-            <section class="hero">
-                <div class="year">'26</div>
-
-                <h1 class="title" aria-label="Portfolio">
-                    <span>P</span><span>o</span><span>r</span><span>t</span
-                    ><span>f</span><span>o</span><span>l</span><span>i</span
-                    ><span>o</span>
-                </h1>
-
-                <div class="name-tag">SATOSHI</div>
-
-                <!-- Put your icon image here: assets/icon.png -->
-                <div class="main-icon">
-                    <img src="./assets/icon.png" alt="Satoshi icon" />
-                </div>
-            </section>
-
-            <section class="intro-section">
-                <!-- Put your ID-card photo here: assets/profile-photo.jpg -->
-                <div class="id-card">
-                    <img
-                        class="id-photo"
-                        src="./assets/profile-photo.png"
-                        alt="Satoshi profile photo"
-                    />
-                    <div class="id-caption">GNSS / RTK / Visualization</div>
-                </div>
-
-                <div class="profile">
-                    <h2>Hi, I'm <span>Satoshi</span></h2>
-                    <p>
-                        I am an IT engineer exploring high-accuracy positioning,
-                        RTK GNSS, moving-base attitude estimation, and
-                        interactive data visualization. I build small but
-                        practical tools that turn raw sensor logs into
-                        meaningful insights.
-                    </p>
-
-                    <div class="info-grid">
-                        <div class="info-card">
-                            <h3>EXPERIENCE</h3>
-                            <div class="item">
-                                <strong>GNSS / RTK Analysis</strong>
-                                <span
-                                    >NMEA parsing, RTK quality evaluation,
-                                    2DRMS, heading analysis.</span
-                                >
-                            </div>
-                            <div class="item">
-                                <strong>Data Visualization</strong>
-                                <span
-                                    >FastAPI, Plotly, Mapbox, dashboard
-                                    prototyping.</span
-                                >
-                            </div>
-                            <div class="item">
-                                <strong>Research Development</strong>
-                                <span
-                                    >Rowing performance analysis using
-                                    positioning data.</span
-                                >
-                            </div>
-                        </div>
-
-                        <div class="info-card">
-                            <h3>PROJECTS</h3>
-                            <div class="item">
-                                <strong>RTK Viewer</strong>
-                                <span
-                                    >A lightweight viewer for GNSS logs and
-                                    moving-base data.</span
-                                >
-                            </div>
-                            <div class="item">
-                                <strong>RowRTK</strong>
-                                <span
-                                    >High-accuracy positioning system concept
-                                    for rowing analysis.</span
-                                >
-                            </div>
-                            <div class="item">
-                                <strong>Tech Museum</strong>
-                                <span
-                                    >Technical experiments shared as visual
-                                    content.</span
-                                >
-                            </div>
-                        </div>
-
-                        <div class="info-card contact">
-                            <h3>CONTACT</h3>
-                            <div class="contact-row">
-                                <span class="icon">GH</span
-                                ><a href="https://github.com/fermerMask"
-                                    >github.com/fermerMask</a
-                                >
-                            </div>
-                            <div class="contact-row">
-                                <span class="icon">IG</span
-                                ><a
-                                    href="https://www.instagram.com/satoshi.tech/"
-                                    >@satoshi.tech</a
-                                >
-                            </div>
-                            <div class="contact-row">
-                                <span class="icon">IN</span
-                                ><a
-                                    href="https://www.linkedin.com/in/satoshi-takeda-831081272/"
-                                    >LinkedIn</a
-                                >
-                            </div>
-
-                            <h3 class="tools-title">TOOLS</h3>
-                            <div class="softwares">
-                                <span>Py</span><span>Go</span><span>C#</span
-                                ><span>RTK</span><span>GIS</span
-                                ><span>API</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <section class="content-heading">
-                <div class="ghost">CONTENT</div>
-                <div class="nums">
-                    <span>01</span><span>02</span><span>03</span><span>04</span
-                    ><span>05</span>
-                </div>
-            </section>
-
-            <section class="project-strip">
-                <article class="project">
-                    <div class="device"></div>
-                    <div class="big-num">1</div>
-                    <small>RTK VIEWER</small>
-                    <p>
-                        Visualizing position, speed, heading and attitude from
-                        GNSS logs.
-                    </p>
-                </article>
-                <article class="project">
-                    <div class="device"></div>
-                    <div class="big-num">2</div>
-                    <small>ROWRTK</small>
-                    <p>
-                        High-accuracy positioning concept for rowing performance
-                        analysis.
-                    </p>
-                </article>
-                <article class="project">
-                    <div class="device"></div>
-                    <div class="big-num">3</div>
-                    <small>MOVING BASE</small>
-                    <p>
-                        Attitude estimation using GNSS multi-antenna baselines.
-                    </p>
-                </article>
-                <article class="project">
-                    <div class="device"></div>
-                    <div class="big-num">4</div>
-                    <small>NMEA PARSER</small>
-                    <p>
-                        Parsing GGA, RMC and PSSN HRP messages into usable data.
-                    </p>
-                </article>
-                <article class="project">
-                    <div class="device"></div>
-                    <div class="big-num">5</div>
-                    <small>TECH CONTENT</small>
-                    <p>
-                        Sharing engineering experiments through visual
-                        storytelling.
-                    </p>
-                </article>
-            </section>
-        </main>
-    </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Satoshi — GNSS &amp; Data Visualization</title>
+  <meta name="description" content="Satoshi’s engineering portfolio. Explore RTK GNSS, rowing analysis and interactive tools for sensor data.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="./"><b>＋</b> fermer<span>Mask</span></a>
+  <nav><a href="#work">Work</a><a href="#about">About</a><a href="https://github.com/fermerMask">GitHub ↗</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <div>
+      <small>Engineering portfolio / 2026</small>
+      <h1>Satoshi<span>.</span></h1>
+      <p>I build tools for precision positioning and interactive data visualization.</p>
+      <a class="button" href="#work">Explore projects <span>↓</span></a>
+    </div>
+    <div class="art">
+      <svg viewBox="0 0 500 500" aria-hidden="true">
+        <circle cx="250" cy="250" r="195" stroke-dasharray="3 6"/>
+        <circle cx="250" cy="250" r="160" fill="#ff602b" stroke="none"/>
+        <g transform="rotate(-35 250 250)">
+          <ellipse cx="250" cy="250" rx="246" ry="112"/>
+          <circle cx="496" cy="250" r="8" fill="#151922"/>
+        </g>
+        <path d="M48 96h20m-10 -10v20M420 396h20m-10 -10v20"/>
+      </svg>
+      <img src="assets/icon.png" alt="Illustration of Satoshi at a NASA exhibit">
+    </div>
+  </section>
+  <section id="work">
+    <small>01 / Selected work</small>
+    <h2>Projects<span>.</span></h2>
+    <article>
+      <img src="assets/RowRTK-release.svg" alt="Four rowers in a racing shell" loading="lazy">
+      <div>
+        <h3><a href="https://github.com/fermerMask/RowRTK-release">RowRTK <span aria-hidden="true">↗</span></a></h3>
+        <p>See live rowing speed and your route on a map, then review stroke count and elapsed time.</p>
+        <code>RTK GNSS</code>
+      </div>
+    </article>
+    <article>
+      <img src="assets/ros2-robot-monitor.png" alt="ROS 2 dashboard waiting for topic data" loading="lazy">
+      <div>
+        <h3><a href="https://github.com/fermerMask/ros2-robot-monitor">ROS 2 Robot Monitor <span aria-hidden="true">↗</span></a></h3>
+        <p>A prototype dashboard for tracking robot position, speed and LiDAR data from live ROS 2 topics or rosbag playback.</p>
+        <code>Robotics</code>
+      </div>
+    </article>
+    <article>
+      <img src="assets/CoDrone.svg" alt="Program blocks controlling a quadcopter" loading="lazy">
+      <div>
+        <h3><a href="https://github.com/fermerMask/CoDrone">CoDrone EDU <span aria-hidden="true">↗</span></a></h3>
+        <p>A Japanese-language Blockly editor that turns blocks into Python for CoDrone EDU. Students can test programs without connecting a drone.</p>
+        <code>Drone / Education</code>
+      </div>
+    </article>
+    <article>
+      <img src="assets/rtk-viewer-movingbase.svg" alt="Example signal traces" loading="lazy">
+      <div>
+        <h3><a href="https://github.com/fermerMask/rtk-viewer-movingbase">MovingBase RTK Viewer <span aria-hidden="true">↗</span></a></h3>
+        <p>Plot a GNSS track alongside speed, fix quality and attitude from NMEA logs.</p>
+        <code>Python / GNSS</code>
+      </div>
+    </article>
+    <article>
+      <img src="assets/PlateauViewer.svg" alt="Illustrated city blocks with selected buildings highlighted" loading="lazy">
+      <div>
+        <h3><a href="https://github.com/fermerMask/PlateauViewer">PLATEAU Viewer <span aria-hidden="true">↗</span></a></h3>
+        <p>Explore Japanese city models in 2D or 3D and see which buildings match simplified hazard scenarios.</p>
+        <code>Streamlit</code>
+      </div>
+    </article>
+    <article>
+      <img src="assets/CityDevelopment.svg" alt="Illustrated route through a city" loading="lazy">
+      <div>
+        <h3><a href="https://github.com/fermerMask/CityDevelopment">City Development <span aria-hidden="true">↗</span></a></h3>
+        <p>IKOMAP is a tourism app prototype exploring map navigation and local recommendations.</p>
+        <code>Python / Kivy</code>
+      </div>
+    </article>
+  </section>
+  <section id="about">
+    <img src="assets/profile-photo.png" alt="Satoshi in front of a rocket display" loading="lazy">
+    <div>
+      <small>02 / About me</small>
+      <h2>Hi, I’m Satoshi<span>.</span></h2>
+      <p>I’m an IT engineer working with RTK GNSS. I analyze positioning accuracy using 2DRMS, evaluate heading estimates and explore how positioning data can help rowers understand their performance.</p>
+        <p>I prototype interactive dashboards with FastAPI, Plotly and Mapbox.</p>
+        <code>Python / Go / C# / GIS</code>
+    </div>
+  </section>
+</main>
+<footer>
+  <small>03 / Get in touch</small>
+  <nav>
+    <a href="https://github.com/fermerMask">GitHub ↗</a>
+    <a href="https://www.instagram.com/satoshi.tech/">Instagram ↗</a>
+    <a href="https://www.linkedin.com/in/satoshi-takeda-831081272/">LinkedIn ↗</a>
+  </nav>
+</footer>
+</body>
 </html>
